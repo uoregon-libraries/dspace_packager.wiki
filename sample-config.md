@@ -16,7 +16,7 @@
 }
 ```
 Notes:
-keys must either reference dublin elements in helpers.py or explicitly be removed in set_metadata().
-"ind" refers to the column index in the metadata sheet
-"val" means the given value can be set on all records
-the method "description" should be defined in the project_methods.py for the given project.
+- keys must either reference dublin elements in helpers.py or explicitly be removed in set_metadata().
+- "ind" refers to the column index in the metadata sheet
+- "val" means the given value can be set on all records
+- the method "description" should be defined in the project_methods.py for the given project.
